@@ -1,6 +1,6 @@
 export const leadFormEndpoint =
   process.env.NEXT_PUBLIC_LEAD_FORM_ENDPOINT ||
-  "https://script.google.com/macros/s/AKfycbxIzQAuV_5wco1wUP8WmSc2APLOU1cyxLvjlFaf70PmckleCDc3P2Ui8j0U3_JoEF2R/exec";
+  "https://script.google.com/macros/s/AKfycbzKp4S_nVxvFRU1R_wpz1MEgVrYpmoyLitx_sIiofHPPsxRXMOmcz9DXxf9l1w9Annd/exec";
 
 export const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";

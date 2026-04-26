@@ -35,6 +35,9 @@ export function ContactForm() {
       service: String(formData.get("service") || ""),
       source: "Noa Beauty Landing Page",
       status: "חדש",
+      lastContactDate: "",
+      nextFollowUpDate: "",
+      appointmentBooked: "לא",
       notes: String(formData.get("notes") || ""),
     };
 
