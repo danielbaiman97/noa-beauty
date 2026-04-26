@@ -1,6 +1,6 @@
 export const leadFormEndpoint =
-  process.env.NEXT_PUBLIC_LEAD_FORM_ENDPOINT ||
-  "https://script.google.com/macros/s/AKfycbzKp4S_nVxvFRU1R_wpz1MEgVrYpmoyLitx_sIiofHPPsxRXMOmcz9DXxf9l1w9Annd/exec";
+  process.env.NEXT_PUBLIC_MAKE_WEBHOOK_ENDPOINT ||
+  "https://hook.eu1.make.com/vsft589uc8yl88j36xy4wqdnypys2lnk";
 
 export const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";

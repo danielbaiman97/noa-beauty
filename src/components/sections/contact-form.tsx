@@ -51,15 +51,17 @@ export function ContactForm() {
     }
 
     try {
-      await fetch(leadFormEndpoint, {
+      const response = await fetch(leadFormEndpoint, {
         method: "POST",
-        // no-cors lets the browser send to Apps Script, but the response is opaque and cannot be verified here.
-        mode: "no-cors",
         headers: {
-          "Content-Type": "text/plain;charset=utf-8",
+          "Content-Type": "application/json",
         },
         body: JSON.stringify(payload),
       });
+
+      if (!response.ok) {
+        throw new Error(`Lead webhook failed with status ${response.status}`);
+      }
 
       setSubmitStatus("success");
       form.reset();
